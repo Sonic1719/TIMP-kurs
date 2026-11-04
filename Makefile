@@ -1,14 +1,21 @@
-COMPILER = g++
-FLAGS = -std=c++14 -Wall
+CXX = g++
+CXXFLAGS = -std=c++14 -Wall -Wextra -O2
+LIBS = -lboost_program_options -lcryptopp -lpthread
 
-all: main.o server.o
-	$(COMPILER) $(FLAGS) main.o server.o -o server_static -lboost_program_options -lcryptopp
+SRCS = main.cpp user_interface.cpp logger.cpp user_database.cpp authenticator.cpp data_processor.cpp communicator.cpp server.cpp errors.cpp
+OBJS = $(SRCS:.cpp=.o)
+TARGET = server
 
-main.o: main.cpp server.h
-	$(COMPILER) $(FLAGS) -c main.cpp -o main.o
+all: $(TARGET)
 
-server.o: server.cpp server.h
-	$(COMPILER) $(FLAGS) -c server.cpp -o server.o
+$(TARGET): $(OBJS)
+	$(CXX) $(CXXFLAGS) -o $(TARGET) $(OBJS) $(LIBS)
+
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
 
 clean:
-	rm -f *.o server_static
+	rm -f $(OBJS) $(TARGET)
+
+
+

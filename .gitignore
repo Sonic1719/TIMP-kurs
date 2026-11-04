@@ -1,5 +1,5 @@
+server
 *.o
-
-server_static
-
 *.log
+*.conf
+
