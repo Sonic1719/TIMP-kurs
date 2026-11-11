@@ -7,8 +7,14 @@
 
 int main(int argc, char** argv) {
     try {
+        if (argc == 1) {
+            std::cout << "[Уведомление]: Сервер запущен без параметров. Будут применены настройки по умолчанию.\n"
+                      << "Для получения информации о доступных ключах ознакомьтесь со справкой ниже:\n" << std::endl;
+        }
+
         UserInterface ui;
         ui.parse(argc, argv);
+
         if (ui.is_help_requested()) return 0;
 
         Logger logger(ui.get_log_path());
@@ -24,3 +30,4 @@ int main(int argc, char** argv) {
     }
     return 0;
 }
+
