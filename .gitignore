@@ -9,3 +9,11 @@ html/nlatex/
 *.log
 valgrind_report.txt
 test_users.conf
+
+html/
+latex/
+*.o
+server
+*.log
+valgrind_report.txt
+test_users.conf

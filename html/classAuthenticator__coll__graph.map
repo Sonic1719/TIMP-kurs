@@ -1,8 +1,0 @@
-<map id="Authenticator" name="Authenticator">
-<area shape="rect" id="Node000001" title="Класс, реализующий аутентификацию с генерацией соли на стороне сервера." alt="" coords="40,321,168,447"/>
-<area shape="rect" id="Node000002" href="$classUserDatabase.html" title="Класс для загрузки и поиска учетных данных пользователей (логин:пароль)." alt="" coords="133,173,264,259"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="177,260,150,308,145,305,172,258"/>
-<area shape="rect" id="Node000003" href="$classLogger.html" title="Класс для записи событий и ошибок в файл журнала." alt="" coords="5,5,155,111"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="75,111,70,181,73,258,82,305,77,306,68,259,65,181,70,111"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="122,109,159,158,155,162,117,113"/>
-</map>
