@@ -1,0 +1,164 @@
+\begin{theindex}
+
+  \item {\texorpdfstring{$\sim$}{\string~}Server}
+    \subitem {Server}, \hyperpage{20}
+
+  \indexspace
+
+  \item {auth}
+    \subitem {Server}, \hyperpage{21}
+  \item {authenticate}
+    \subitem {Authenticator}, \hyperpage{8}
+  \item {Authenticator}, \hyperpage{7}
+    \subitem {authenticate}, \hyperpage{8}
+    \subitem {Authenticator}, \hyperpage{8}
+    \subitem {db}, \hyperpage{9}
+    \subitem {generate\_salt}, \hyperpage{9}
+    \subitem {logger}, \hyperpage{9}
+    \subitem {user\_exists}, \hyperpage{9}
+  \item {authenticator.cpp}, \hyperpage{31}
+  \item {authenticator.h}, \hyperpage{31}
+  \item {AuthError}, \hyperpage{10}
+    \subitem {AuthError}, \hyperpage{11}
+
+  \indexspace
+
+  \item {calculate\_product}
+    \subitem {DataProcessor}, \hyperpage{15}
+  \item {Communicator}, \hyperpage{12}
+    \subitem {read\_all}, \hyperpage{12}
+  \item {communicator.cpp}, \hyperpage{33}
+  \item {communicator.h}, \hyperpage{34}
+  \item {config\_path}
+    \subitem {UserInterface}, \hyperpage{29}
+  \item {credentials}
+    \subitem {UserDatabase}, \hyperpage{25}
+
+  \indexspace
+
+  \item {data\_processor.cpp}, \hyperpage{35}
+  \item {data\_processor.h}, \hyperpage{35}
+  \item {DatabaseError}, \hyperpage{13}
+    \subitem {DatabaseError}, \hyperpage{14}
+  \item {DataProcessor}, \hyperpage{15}
+    \subitem {calculate\_product}, \hyperpage{15}
+  \item {db}
+    \subitem {Authenticator}, \hyperpage{9}
+
+  \indexspace
+
+  \item {errors.cpp}, \hyperpage{37}
+  \item {errors.h}, \hyperpage{37}
+
+  \indexspace
+
+  \item {generate\_salt}
+    \subitem {Authenticator}, \hyperpage{9}
+  \item {get\_config\_path}
+    \subitem {UserInterface}, \hyperpage{27}
+  \item {get\_current\_time}
+    \subitem {Logger}, \hyperpage{17}
+  \item {get\_log\_path}
+    \subitem {UserInterface}, \hyperpage{27}
+  \item {get\_password}
+    \subitem {UserDatabase}, \hyperpage{25}
+  \item {get\_port}
+    \subitem {UserInterface}, \hyperpage{27}
+
+  \indexspace
+
+  \item {handle\_session}
+    \subitem {Server}, \hyperpage{20}
+  \item {help\_requested}
+    \subitem {UserInterface}, \hyperpage{29}
+
+  \indexspace
+
+  \item {is\_help\_requested}
+    \subitem {UserInterface}, \hyperpage{27}
+
+  \indexspace
+
+  \item {listen\_sock}
+    \subitem {Server}, \hyperpage{21}
+  \item {log}
+    \subitem {Logger}, \hyperpage{17}
+  \item {log\_path}
+    \subitem {Logger}, \hyperpage{18}
+    \subitem {UserInterface}, \hyperpage{29}
+  \item {Logger}, \hyperpage{16}
+    \subitem {get\_current\_time}, \hyperpage{17}
+    \subitem {log}, \hyperpage{17}
+    \subitem {log\_path}, \hyperpage{18}
+    \subitem {Logger}, \hyperpage{17}
+  \item {logger}
+    \subitem {Authenticator}, \hyperpage{9}
+    \subitem {Server}, \hyperpage{21}
+    \subitem {UserDatabase}, \hyperpage{25}
+  \item {logger.cpp}, \hyperpage{39}
+  \item {logger.h}, \hyperpage{39}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{41}
+  \item {main.cpp}, \hyperpage{41}
+    \subitem {main}, \hyperpage{41}
+
+  \indexspace
+
+  \item {parse}
+    \subitem {UserInterface}, \hyperpage{28}
+  \item {port}
+    \subitem {Server}, \hyperpage{21}
+    \subitem {UserInterface}, \hyperpage{29}
+
+  \indexspace
+
+  \item {read\_all}
+    \subitem {Communicator}, \hyperpage{12}
+
+  \indexspace
+
+  \item {Server}, \hyperpage{18}
+    \subitem {\texorpdfstring{$\sim$}{\string~}Server}, \hyperpage{20}
+    \subitem {auth}, \hyperpage{21}
+    \subitem {handle\_session}, \hyperpage{20}
+    \subitem {listen\_sock}, \hyperpage{21}
+    \subitem {logger}, \hyperpage{21}
+    \subitem {port}, \hyperpage{21}
+    \subitem {Server}, \hyperpage{20}
+    \subitem {start}, \hyperpage{21}
+  \item {server.cpp}, \hyperpage{41}
+  \item {server.h}, \hyperpage{42}
+  \item {ServerError}, \hyperpage{22}
+    \subitem {ServerError}, \hyperpage{23}
+  \item {start}
+    \subitem {Server}, \hyperpage{21}
+
+  \indexspace
+
+  \item {user\_database.cpp}, \hyperpage{44}
+  \item {user\_database.h}, \hyperpage{44}
+  \item {user\_exists}
+    \subitem {Authenticator}, \hyperpage{9}
+  \item {user\_interface.cpp}, \hyperpage{46}
+  \item {user\_interface.h}, \hyperpage{47}
+  \item {UserDatabase}, \hyperpage{23}
+    \subitem {credentials}, \hyperpage{25}
+    \subitem {get\_password}, \hyperpage{25}
+    \subitem {logger}, \hyperpage{25}
+    \subitem {UserDatabase}, \hyperpage{24}
+  \item {UserInterface}, \hyperpage{26}
+    \subitem {config\_path}, \hyperpage{29}
+    \subitem {get\_config\_path}, \hyperpage{27}
+    \subitem {get\_log\_path}, \hyperpage{27}
+    \subitem {get\_port}, \hyperpage{27}
+    \subitem {help\_requested}, \hyperpage{29}
+    \subitem {is\_help\_requested}, \hyperpage{27}
+    \subitem {log\_path}, \hyperpage{29}
+    \subitem {parse}, \hyperpage{28}
+    \subitem {port}, \hyperpage{29}
+    \subitem {UserInterface}, \hyperpage{27}
+
+\end{theindex}

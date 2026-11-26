@@ -1,0 +1,149 @@
+\doxysection{Класс Authenticator}
+\hypertarget{classAuthenticator}{}\label{classAuthenticator}\index{Authenticator@{Authenticator}}
+
+
+Класс, реализующий аутентификацию с генерацией соли на стороне сервера.  
+
+
+
+
+{\ttfamily \#include $<$authenticator.\+h$>$}
+
+
+
+Граф связей класса Authenticator\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=274pt]{classAuthenticator__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classAuthenticator_ad6f223f91f401b773b3a7b397e577ecb}{Authenticator}} (\mbox{\hyperlink{classUserDatabase}{User\+Database}} \&db\+\_\+ref, \mbox{\hyperlink{classLogger}{Logger}} \&log\+\_\+ref)
+\begin{DoxyCompactList}\small\item\em Конструктор подсистемы аутентификации. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classAuthenticator_ade02047c69d84ee0875147893ba3c649}{generate\+\_\+salt}} ()
+\begin{DoxyCompactList}\small\item\em Генерирует 64-\/битную соль. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classAuthenticator_a3c760e22f5faaf1fa10e090fdc09cab7}{user\+\_\+exists}} (const std\+::string \&login)
+\begin{DoxyCompactList}\small\item\em Проверяет наличие пользователя в базе данных -\/ идентификация. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classAuthenticator_a81a4d92cbe1eafabc403b0543d906c57}{authenticate}} (const std\+::string \&login, const std\+::string \&salt16, const std\+::string \&client\+\_\+hash)
+\begin{DoxyCompactList}\small\item\em Проверяет подлинность клиента, сравнивая хеши. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUserDatabase}{User\+Database}} \& \mbox{\hyperlink{classAuthenticator_aa55c28c3517ece69c91584f54da2f6a4}{db}}
+\begin{DoxyCompactList}\small\item\em Ссылка на базу данных пользователей. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classLogger}{Logger}} \& \mbox{\hyperlink{classAuthenticator_a5528e6dba1ae44cb483f4b3a1cb1ba0a}{logger}}
+\begin{DoxyCompactList}\small\item\em Ссылка на систему логирования. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс, реализующий аутентификацию с генерацией соли на стороне сервера. 
+
+Использует библиотеку Crypto++ для генерации 64-\/битной соли и вычисления хеша SHA-\/1. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classAuthenticator_ad6f223f91f401b773b3a7b397e577ecb}\label{classAuthenticator_ad6f223f91f401b773b3a7b397e577ecb} 
+\index{Authenticator@{Authenticator}!Authenticator@{Authenticator}}
+\index{Authenticator@{Authenticator}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{Authenticator()}{Authenticator()}}
+{\footnotesize\ttfamily Authenticator\+::\+Authenticator (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUserDatabase}{User\+Database}} \&}]{db\+\_\+ref,  }\item[{\mbox{\hyperlink{classLogger}{Logger}} \&}]{log\+\_\+ref }\end{DoxyParamCaption})}
+
+
+
+Конструктор подсистемы аутентификации. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em db\+\_\+ref} & Ссылка на базу учетных записей. \\
+\hline
+\mbox{\texttt{ in}}  & {\em log\+\_\+ref} & Ссылка на журнал работы. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classAuthenticator_a81a4d92cbe1eafabc403b0543d906c57}\label{classAuthenticator_a81a4d92cbe1eafabc403b0543d906c57} 
+\index{Authenticator@{Authenticator}!authenticate@{authenticate}}
+\index{authenticate@{authenticate}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{authenticate()}{authenticate()}}
+{\footnotesize\ttfamily bool Authenticator\+::authenticate (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{login,  }\item[{const std\+::string \&}]{salt16,  }\item[{const std\+::string \&}]{client\+\_\+hash }\end{DoxyParamCaption})}
+
+
+
+Проверяет подлинность клиента, сравнивая хеши. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em login} & Идентификатор клиента. \\
+\hline
+\mbox{\texttt{ in}}  & {\em salt16} & Сгенерированная сервером строка соли. \\
+\hline
+\mbox{\texttt{ in}}  & {\em client\+\_\+hash} & Полученный от клиента SHA-\/1 хеш. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если вычисленный хеш совпадает с присланным; false — при несовпадении или отсутствии логина. 
+\end{DoxyReturn}
+\Hypertarget{classAuthenticator_ade02047c69d84ee0875147893ba3c649}\label{classAuthenticator_ade02047c69d84ee0875147893ba3c649} 
+\index{Authenticator@{Authenticator}!generate\_salt@{generate\_salt}}
+\index{generate\_salt@{generate\_salt}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{generate\_salt()}{generate\_salt()}}
+{\footnotesize\ttfamily std\+::string Authenticator\+::generate\+\_\+salt (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Генерирует 64-\/битную соль. 
+
+\begin{DoxyReturn}{Возвращает}
+Строка из 16 шестнадцатеричных символов в верхнем регистре (дополненная слева нулями). 
+\end{DoxyReturn}
+\Hypertarget{classAuthenticator_a3c760e22f5faaf1fa10e090fdc09cab7}\label{classAuthenticator_a3c760e22f5faaf1fa10e090fdc09cab7} 
+\index{Authenticator@{Authenticator}!user\_exists@{user\_exists}}
+\index{user\_exists@{user\_exists}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{user\_exists()}{user\_exists()}}
+{\footnotesize\ttfamily bool Authenticator\+::user\+\_\+exists (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{login }\end{DoxyParamCaption})}
+
+
+
+Проверяет наличие пользователя в базе данных -\/ идентификация. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em login} & Логин клиента. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если логин зарегистрирован в базе; false — если не найден. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classAuthenticator_aa55c28c3517ece69c91584f54da2f6a4}\label{classAuthenticator_aa55c28c3517ece69c91584f54da2f6a4} 
+\index{Authenticator@{Authenticator}!db@{db}}
+\index{db@{db}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{db}{db}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classUserDatabase}{User\+Database}}\& Authenticator\+::db\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Ссылка на базу данных пользователей. 
+
+\Hypertarget{classAuthenticator_a5528e6dba1ae44cb483f4b3a1cb1ba0a}\label{classAuthenticator_a5528e6dba1ae44cb483f4b3a1cb1ba0a} 
+\index{Authenticator@{Authenticator}!logger@{logger}}
+\index{logger@{logger}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{logger}{logger}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classLogger}{Logger}}\& Authenticator\+::logger\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Ссылка на систему логирования. 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{authenticator_8h}{authenticator.\+h}}\item 
+\mbox{\hyperlink{authenticator_8cpp}{authenticator.\+cpp}}\end{DoxyCompactItemize}

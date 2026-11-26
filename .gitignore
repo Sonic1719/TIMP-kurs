@@ -3,3 +3,9 @@ server
 *.log
 *.conf
 
+
+*.o
+html/nlatex/
+*.log
+valgrind_report.txt
+test_users.conf

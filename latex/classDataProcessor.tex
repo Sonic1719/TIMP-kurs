@@ -1,0 +1,56 @@
+\doxysection{Класс Data\+Processor}
+\hypertarget{classDataProcessor}{}\label{classDataProcessor}\index{DataProcessor@{DataProcessor}}
+
+
+Класс для выполнения вычислений над векторами чисел с плавающей точкой.  
+
+
+
+
+{\ttfamily \#include $<$data\+\_\+processor.\+h$>$}
+
+
+
+Граф связей класса Data\+Processor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=195pt]{classDataProcessor__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static float \mbox{\hyperlink{classDataProcessor_ab78f23f6ebfc39c5056f8bd45897ed4f}{calculate\+\_\+product}} (const std\+::vector$<$ float $>$ \&vec)
+\begin{DoxyCompactList}\small\item\em Вычисляет произведение элементов вектора типа float. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для выполнения вычислений над векторами чисел с плавающей точкой. 
+
+\doxysubsection{Методы}
+\Hypertarget{classDataProcessor_ab78f23f6ebfc39c5056f8bd45897ed4f}\label{classDataProcessor_ab78f23f6ebfc39c5056f8bd45897ed4f} 
+\index{DataProcessor@{DataProcessor}!calculate\_product@{calculate\_product}}
+\index{calculate\_product@{calculate\_product}!DataProcessor@{DataProcessor}}
+\doxysubsubsection{\texorpdfstring{calculate\_product()}{calculate\_product()}}
+{\footnotesize\ttfamily float Data\+Processor\+::calculate\+\_\+product (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ float $>$ \&}]{vec }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Вычисляет произведение элементов вектора типа float. 
+
+Промежуточные вычисления производятся в типе double для отслеживания переполнения. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em vec} & Входной вектор чисел типа float. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Произведение элементов вектора. При переполнении вверх возвращает +inf, при переполнении вниз — -\/inf, для пустого вектора — 0.\+0f. 
+\end{DoxyReturn}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{data__processor_8h}{data\+\_\+processor.\+h}}\item 
+\mbox{\hyperlink{data__processor_8cpp}{data\+\_\+processor.\+cpp}}\end{DoxyCompactItemize}

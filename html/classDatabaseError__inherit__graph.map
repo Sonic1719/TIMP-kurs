@@ -1,0 +1,7 @@
+<map id="DatabaseError" name="DatabaseError">
+<area shape="rect" id="Node000001" title="Исключение, возникающее при ошибках работы с базой данных клиентов." alt="" coords="5,232,137,297"/>
+<area shape="rect" id="Node000002" href="$classServerError.html" title="Базовый класс исключений сервера." alt="" coords="15,119,127,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,198,74,232,69,232,69,198"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="6,5,137,71"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="74,84,74,119,69,119,69,84"/>
+</map>

@@ -1,0 +1,163 @@
+\doxysection{Класс Server}
+\hypertarget{classServer}{}\label{classServer}\index{Server@{Server}}
+
+
+Однопоточный TCP-\/сервер для аутентификации клиентов и обработки числовых векторов.  
+
+
+
+
+{\ttfamily \#include $<$server.\+h$>$}
+
+
+
+Граф связей класса Server\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=550pt]{classServer__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classServer_ad2fe8f5b3631e0de798d12d556cec58a}{Server}} (int port\+\_\+num, \mbox{\hyperlink{classLogger}{Logger}} \&log\+\_\+ref, \mbox{\hyperlink{classAuthenticator}{Authenticator}} \&auth\+\_\+ref)
+\begin{DoxyCompactList}\small\item\em Конструктор сетевого сервера. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classServer_a4b3aa2579cb1c8cd1d069582c14d0fa6}{\texorpdfstring{$\sim$}{\string~}\+Server}} ()
+\begin{DoxyCompactList}\small\item\em Деструктор сервера, закрывающий слушающий сокет. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_a7eac07d2582fa01c2671362efa955b31}{start}} ()
+\begin{DoxyCompactList}\small\item\em Инициализирует сокет, адрес и запускает бесконечный цикл приема клиентов. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classServer_a3c91d85e97bd21742835fc3c8f7a475c}{handle\+\_\+session}} (int client\+\_\+sock)
+\begin{DoxyCompactList}\small\item\em Обрабатывает сеанс взаимодействия с одним подключившимся клиентом. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classServer_a926c9dae229a62b6d33fdbb41dca6d82}{port}}
+\begin{DoxyCompactList}\small\item\em Номер прослушиваемого TCP-\/порта. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classLogger}{Logger}} \& \mbox{\hyperlink{classServer_a3c1f558b24a485a61822b50d3a02192a}{logger}}
+\begin{DoxyCompactList}\small\item\em Ссылка на модуль логирования. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classAuthenticator}{Authenticator}} \& \mbox{\hyperlink{classServer_a78c63d6039f69b9fac873f24ee5db417}{auth}}
+\begin{DoxyCompactList}\small\item\em Ссылка на модуль аутентификации. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classServer_acc345f54a55757dce3a0a3b74a6a5b2d}{listen\+\_\+sock}}
+\begin{DoxyCompactList}\small\item\em Дескриптор сокета. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Однопоточный TCP-\/сервер для аутентификации клиентов и обработки числовых векторов. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classServer_ad2fe8f5b3631e0de798d12d556cec58a}\label{classServer_ad2fe8f5b3631e0de798d12d556cec58a} 
+\index{Server@{Server}!Server@{Server}}
+\index{Server@{Server}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{Server()}{Server()}}
+{\footnotesize\ttfamily Server\+::\+Server (\begin{DoxyParamCaption}\item[{int}]{port\+\_\+num,  }\item[{\mbox{\hyperlink{classLogger}{Logger}} \&}]{log\+\_\+ref,  }\item[{\mbox{\hyperlink{classAuthenticator}{Authenticator}} \&}]{auth\+\_\+ref }\end{DoxyParamCaption})}
+
+
+
+Конструктор сетевого сервера. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em port\+\_\+num} & TCP-\/порт для приема входящих соединений. \\
+\hline
+\mbox{\texttt{ in}}  & {\em log\+\_\+ref} & Ссылка на объект \doxylink{classLogger}{Logger}. \\
+\hline
+\mbox{\texttt{ in}}  & {\em auth\+\_\+ref} & Ссылка на объект \doxylink{classAuthenticator}{Authenticator}. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classServer_a4b3aa2579cb1c8cd1d069582c14d0fa6}\label{classServer_a4b3aa2579cb1c8cd1d069582c14d0fa6} 
+\index{Server@{Server}!````~Server@{\texorpdfstring{$\sim$}{\string~}Server}}
+\index{````~Server@{\texorpdfstring{$\sim$}{\string~}Server}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Server()}{\string~Server()}}
+{\footnotesize\ttfamily Server\+::\texorpdfstring{$\sim$}{\string~}\+Server (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Деструктор сервера, закрывающий слушающий сокет. 
+
+
+
+\doxysubsection{Методы}
+\Hypertarget{classServer_a3c91d85e97bd21742835fc3c8f7a475c}\label{classServer_a3c91d85e97bd21742835fc3c8f7a475c} 
+\index{Server@{Server}!handle\_session@{handle\_session}}
+\index{handle\_session@{handle\_session}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{handle\_session()}{handle\_session()}}
+{\footnotesize\ttfamily void Server\+::handle\+\_\+session (\begin{DoxyParamCaption}\item[{int}]{client\+\_\+sock }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Обрабатывает сеанс взаимодействия с одним подключившимся клиентом. 
+
+Выполняет идентификацию, аутентификацию, прием векторов, расчет произведений и отправку результатов. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em client\+\_\+sock} & Дескриптор сокета подключенного клиента. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classServer_a7eac07d2582fa01c2671362efa955b31}\label{classServer_a7eac07d2582fa01c2671362efa955b31} 
+\index{Server@{Server}!start@{start}}
+\index{start@{start}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{start()}{start()}}
+{\footnotesize\ttfamily void Server\+::start (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Инициализирует сокет, адрес и запускает бесконечный цикл приема клиентов. 
+
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::runtime\+\_\+error} & При критических ошибках создания сокета, bind или listen. \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classServer_a78c63d6039f69b9fac873f24ee5db417}\label{classServer_a78c63d6039f69b9fac873f24ee5db417} 
+\index{Server@{Server}!auth@{auth}}
+\index{auth@{auth}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{auth}{auth}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classAuthenticator}{Authenticator}}\& Server\+::auth\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Ссылка на модуль аутентификации. 
+
+\Hypertarget{classServer_acc345f54a55757dce3a0a3b74a6a5b2d}\label{classServer_acc345f54a55757dce3a0a3b74a6a5b2d} 
+\index{Server@{Server}!listen\_sock@{listen\_sock}}
+\index{listen\_sock@{listen\_sock}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{listen\_sock}{listen\_sock}}
+{\footnotesize\ttfamily int Server\+::listen\+\_\+sock\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Дескриптор сокета. 
+
+\Hypertarget{classServer_a3c1f558b24a485a61822b50d3a02192a}\label{classServer_a3c1f558b24a485a61822b50d3a02192a} 
+\index{Server@{Server}!logger@{logger}}
+\index{logger@{logger}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{logger}{logger}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classLogger}{Logger}}\& Server\+::logger\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Ссылка на модуль логирования. 
+
+\Hypertarget{classServer_a926c9dae229a62b6d33fdbb41dca6d82}\label{classServer_a926c9dae229a62b6d33fdbb41dca6d82} 
+\index{Server@{Server}!port@{port}}
+\index{port@{port}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{port}{port}}
+{\footnotesize\ttfamily int Server\+::port\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Номер прослушиваемого TCP-\/порта. 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{server_8h}{server.\+h}}\item 
+\mbox{\hyperlink{server_8cpp}{server.\+cpp}}\end{DoxyCompactItemize}

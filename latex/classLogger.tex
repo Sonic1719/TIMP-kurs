@@ -1,0 +1,113 @@
+\doxysection{Класс Logger}
+\hypertarget{classLogger}{}\label{classLogger}\index{Logger@{Logger}}
+
+
+Класс для записи событий и ошибок в файл журнала.  
+
+
+
+
+{\ttfamily \#include $<$logger.\+h$>$}
+
+
+
+Граф связей класса Logger\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=192pt]{classLogger__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classLogger_ac390187559f7ea8443241830862f7a33}{Logger}} (std\+::string path="{}/var/\mbox{\hyperlink{classLogger_ac2fcfe541b0aae1301ea96c78769df74}{log}}/vcalc.\+log"{})
+\begin{DoxyCompactList}\small\item\em Конструктор класса \doxylink{classLogger}{Logger}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classLogger_ac2fcfe541b0aae1301ea96c78769df74}{log}} (const std\+::string \&message, bool is\+\_\+critical=false)
+\begin{DoxyCompactList}\small\item\em Записывает сообщение в файл журнала. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classLogger_aaff42813783601ee85e141e68893af96}{get\+\_\+current\+\_\+time}} ()
+\begin{DoxyCompactList}\small\item\em Получает текущее системное время. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classLogger_ac3b9420ab7de6eb3b54944a891cb4907}{log\+\_\+path}}
+\begin{DoxyCompactList}\small\item\em Путь к файлу журнала работы. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для записи событий и ошибок в файл журнала. 
+
+Формирует записи с отметкой времени и уровнем критичности (\mbox{[}CRITICAL\mbox{]} или \mbox{[}NON-\/\+CRITICAL\mbox{]}). 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classLogger_ac390187559f7ea8443241830862f7a33}\label{classLogger_ac390187559f7ea8443241830862f7a33} 
+\index{Logger@{Logger}!Logger@{Logger}}
+\index{Logger@{Logger}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{Logger()}{Logger()}}
+{\footnotesize\ttfamily Logger\+::\+Logger (\begin{DoxyParamCaption}\item[{std\+::string}]{path = {\ttfamily "{}/var/\mbox{\hyperlink{classLogger_ac2fcfe541b0aae1301ea96c78769df74}{log}}/vcalc.log"{}} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса \doxylink{classLogger}{Logger}. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em path} & Путь к файлу журнала (по умолчанию "{}/var/log/vcalc.\+log"{}). \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classLogger_aaff42813783601ee85e141e68893af96}\label{classLogger_aaff42813783601ee85e141e68893af96} 
+\index{Logger@{Logger}!get\_current\_time@{get\_current\_time}}
+\index{get\_current\_time@{get\_current\_time}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{get\_current\_time()}{get\_current\_time()}}
+{\footnotesize\ttfamily std\+::string Logger\+::get\+\_\+current\+\_\+time (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Получает текущее системное время. 
+
+\begin{DoxyReturn}{Возвращает}
+Строка с датой и временем в формате YYYY-\/\+MM-\/\+DD HH\+:\+MM\+:SS. 
+\end{DoxyReturn}
+\Hypertarget{classLogger_ac2fcfe541b0aae1301ea96c78769df74}\label{classLogger_ac2fcfe541b0aae1301ea96c78769df74} 
+\index{Logger@{Logger}!log@{log}}
+\index{log@{log}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{log()}{log()}}
+{\footnotesize\ttfamily void Logger\+::log (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message,  }\item[{bool}]{is\+\_\+critical = {\ttfamily false} }\end{DoxyParamCaption})}
+
+
+
+Записывает сообщение в файл журнала. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em message} & Текст сообщения об ошибке или событии. \\
+\hline
+\mbox{\texttt{ in}}  & {\em is\+\_\+critical} & Флаг критичности ошибки (true — критическая, false — некритическая). \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classLogger_ac3b9420ab7de6eb3b54944a891cb4907}\label{classLogger_ac3b9420ab7de6eb3b54944a891cb4907} 
+\index{Logger@{Logger}!log\_path@{log\_path}}
+\index{log\_path@{log\_path}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{log\_path}{log\_path}}
+{\footnotesize\ttfamily std\+::string Logger\+::log\+\_\+path\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Путь к файлу журнала работы. 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{logger_8h}{logger.\+h}}\item 
+\mbox{\hyperlink{logger_8cpp}{logger.\+cpp}}\end{DoxyCompactItemize}

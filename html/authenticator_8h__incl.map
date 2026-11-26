@@ -1,0 +1,14 @@
+<map id="authenticator.h" name="authenticator.h">
+<area shape="rect" id="Node000001" title="Система идентификации и аутентификации клиентов." alt="" coords="31,5,151,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="10,225,69,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="68,33,40,52,28,65,18,80,9,114,11,150,19,184,30,212,25,214,14,185,6,151,4,113,13,78,23,62,37,48,65,29"/>
+<area shape="rect" id="Node000003" href="$user__database_8h.html" title="Модуль управления базой учетных записей клиентов." alt="" coords="27,79,156,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="94,31,94,65,89,65,89,31"/>
+<area shape="rect" id="Node000005" href="$logger_8h.html" title="Модуль ведения журнала работы сервера." alt="" coords="151,152,226,177"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="115,28,144,49,171,77,184,108,190,138,185,139,179,109,167,80,141,53,112,33"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="88,105,67,153,48,213,43,211,62,151,83,103"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="77,152,127,177"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="96,104,101,138,96,139,91,105"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="109,102,163,141,160,146,106,106"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="166,180,77,222,75,217,164,175"/>
+</map>
