@@ -170,8 +170,7 @@ html {
     }
 }
 
-@media (prefers-color-scheme: dark) {
-    html:not(.light-mode) {
+    html {
         color-scheme: dark;
 
         --primary-color: #1982d2;
@@ -231,7 +230,7 @@ html {
         --fragment-linenumber-background: #35393c;
         --fragment-linenumber-border: #1f1f1f;
     }
-}
+
 
 /* dark mode variables are defined twice, to support both the dark-mode without and with doxygen-awesome-darkmode-toggle.js */
 html.dark-mode {
