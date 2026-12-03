@@ -1,0 +1,9 @@
+<map id="Иерархия классов. Графический вид." name="Иерархия классов. Графический вид.">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,31,144,56"/>
+<area shape="rect" id="Node000001" href="$classServerError.html" title="Базовый класс исключений сервера." alt="" coords="192,31,287,56"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="158,41,192,41,192,46,158,46"/>
+<area shape="rect" id="Node000002" href="$classAuthError.html" title="Исключение, возникающее при сбоях в подсистеме аутентификации." alt="" coords="351,5,433,31"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="300,31,350,22,351,27,301,36"/>
+<area shape="rect" id="Node000003" href="$classDatabaseError.html" title="Исключение, возникающее при ошибках работы с базой данных клиентов." alt="" coords="335,55,449,80"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="301,50,335,56,334,61,300,56"/>
+</map>
